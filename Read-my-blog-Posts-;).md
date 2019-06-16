@@ -1,1 +1,1 @@
-Welcome to the Saidia-Mwafrika wiki!
+Hi there. Do check out my Blog on: [Ndekere's Blog](https://gainwithndekere.com) Thanks!
