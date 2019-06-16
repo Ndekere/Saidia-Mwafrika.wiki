@@ -47,3 +47,9 @@
 24) [What was Iron Man’s funny nickname for Loki, Thanos, Fat Thor?](https://gainwithndekere.com/what-was-iron-mans-funny-nickname-for-loki-thanos-fat-thor/index.htm)
 
 25) [Crisis in Venezuela: More than 4 million Venezuelans have left the country](https://gainwithndekere.com/crisis-in-venezuela-more-than-4-million-venezuelans-have-left-the-country/index.htm)
+
+26) [Former security officer: Google was wrong to please China with the ‘Dragonfly’ project.](https://gainwithndekere.com/former-security-officer-google-was-wrong-to-please-china-with-the-dragonfly-project/index.htm)
+
+27) [World news: The US halts tax imposition on Mexico; The Philippines needs a move to protect the marine environment in the South China Sea](https://gainwithndekere.com/world-news-the-us-halts-tax-imposition-on-mexico-the-philippines-needs-a-move-to-protect-the-marine-environment-in-the-south-china-sea/index.htm)
+
+28) [President Trump wrote a sentence about the Moon, people who understood the surface hurriedly laughed, not expecting what he said was bigger than that.](https://gainwithndekere.com/president-trump-wrote-a-sentence-about-the-moon-people-who-understood-the-surface-hurriedly-laughed-not-expecting-what-he-said-was-bigger-than-that/index.htm)
