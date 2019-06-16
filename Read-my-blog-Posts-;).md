@@ -38,3 +38,12 @@
 
 20) [Brit arrested in Malta for sixteen year old murder](https://gainwithndekere.com/brit-arrested-in-malta-for-sixteen-year-old-murder/index.htm)
 
+21) [CNN: A boy arrested at the age of 13 is now threatened with death penalty in Saudi Arabia](https://gainwithndekere.com/cnn-a-boy-arrested-at-the-age-of-13-is-now-threatened-with-death-penalty-in-saudi-arabia/index.htm)
+
+22) [Hell-spotted monkeys dead from thirst in India: “This is extremely rare”](https://gainwithndekere.com/hell-spotted-monkeys-dead-from-thirst-in-india-this-is-extremely-rare/index.htm)
+
+23) [Well-known journalist detained in Russia was taken to hospital – Attorney suspects police abuse](https://gainwithndekere.com/well-known-journalist-detained-in-russia-was-taken-to-hospital-attorney-suspects-police-abuse/index.htm)
+
+24) [What was Iron Man’s funny nickname for Loki, Thanos, Fat Thor?](https://gainwithndekere.com/what-was-iron-mans-funny-nickname-for-loki-thanos-fat-thor/index.htm)
+
+25) [Crisis in Venezuela: More than 4 million Venezuelans have left the country](https://gainwithndekere.com/crisis-in-venezuela-more-than-4-million-venezuelans-have-left-the-country/index.htm)
