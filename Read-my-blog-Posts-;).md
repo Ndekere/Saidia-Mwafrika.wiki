@@ -1,4 +1,4 @@
-i) [A leaked graphic showing the Cyberpunk 2077 release.CD Projekt does not save on players](https://gainwithndekere.com/a-leaked-graphic-showing-the-cyberpunk-2077-release-cd-projekt-does-not-save-on-players/index.htm)
+1) [A leaked graphic showing the Cyberpunk 2077 release.CD Projekt does not save on players](https://gainwithndekere.com/a-leaked-graphic-showing-the-cyberpunk-2077-release-cd-projekt-does-not-save-on-players/index.htm)
 
 2) [Jeff Bezos tested his robotic arms. In his opinion, they are “strangely natural”](https://gainwithndekere.com/jeff-bezos-tested-his-robotic-arms-in-his-opinion-they-are-strangely-natural/index.htm)
 
