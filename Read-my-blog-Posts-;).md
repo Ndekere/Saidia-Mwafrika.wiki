@@ -12,7 +12,7 @@
 
 7) [Hong Kong considers suspending controversial extradition bill](https://gainwithndekere.com/hong-kong-considers-suspending-controversial-extradition-bill/index.htm)
 
-8)[US changes its strategy on rare earths for trade war with China](https://gainwithndekere.com/us-changes-its-strategy-on-rare-earths-for-trade-war-with-china/index.htm)
+8) [US changes its strategy on rare earths for trade war with China](https://gainwithndekere.com/us-changes-its-strategy-on-rare-earths-for-trade-war-with-china/index.htm)
 
 9) [Relations between the US and Turkey are on the verge of freezing](https://gainwithndekere.com/relations-between-the-us-and-turkey-are-on-the-verge-of-freezing/index.htm)
 
@@ -29,4 +29,12 @@
 15) [The world’s first zero-waste flight. More than 160 people only discharge a small garbage bag!](https://gainwithndekere.com/the-worlds-first-zero-waste-flight-more-than-160-people-only-discharge-a-small-garbage-bag/index.htm)
 
 16) [Vietnam:The total solar eclipse will appear on July 2](https://gainwithndekere.com/vietnamthe-total-solar-eclipse-will-appear-on-july-2/index.htm)
+
+17) [Venezuela crisis: Terrorist organization earns money from drug trafficking in Venezuela](https://gainwithndekere.com/venezuela-crisis-terrorist-organization-earns-money-from-drug-trafficking-in-venezuela/index.htm)
+
+18) [By 2025, the online food market in Russia will grow at least twice – X5 Retail](https://gainwithndekere.com/by-2025-the-online-food-market-in-russia-will-grow-at-least-twice-x5-retail/index.htm)
+
+19) [In the US, innovative aircraft is declassified](https://gainwithndekere.com/in-the-us-innovative-aircraft-is-declassified/index.htm)
+
+20) [Brit arrested in Malta for sixteen year old murder](https://gainwithndekere.com/brit-arrested-in-malta-for-sixteen-year-old-murder/index.htm)
 
