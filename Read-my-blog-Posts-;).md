@@ -11,3 +11,22 @@
 6) [Iran rejects “unfounded accusations” by the US regarding the attack in the Gulf of Oman](https://gainwithndekere.com/iran-rejects-unfounded-accusations-by-the-us-regarding-the-attack-in-the-gulf-of-oman/index.htm)
 
 7) [Hong Kong considers suspending controversial extradition bill](https://gainwithndekere.com/hong-kong-considers-suspending-controversial-extradition-bill/index.htm)
+
+8)[US changes its strategy on rare earths for trade war with China](https://gainwithndekere.com/us-changes-its-strategy-on-rare-earths-for-trade-war-with-china/index.htm)
+
+9) [Relations between the US and Turkey are on the verge of freezing](https://gainwithndekere.com/relations-between-the-us-and-turkey-are-on-the-verge-of-freezing/index.htm)
+
+10) [World News: Hundreds of thousands of Hong Kong people protest against China’s extradition bill](https://gainwithndekere.com/world-news-hundreds-of-thousands-of-hong-kong-people-protest-against-chinas-extradition-bill/index.htm)
+
+11) [President Trump: China has ‘eaten us alive’ under Obama](https://gainwithndekere.com/president-trump-china-has-eaten-us-alive-under-obama/index.htm)
+
+12) [Chinese shadow shifts to Taiwan’s election](https://gainwithndekere.com/chinese-shadow-shifts-to-taiwans-election/index.htm)
+
+13) [Discover 10 interesting Buddhist monasteries in the world](https://gainwithndekere.com/discover-10-interesting-buddhist-monasteries-in-the-world/index.htm)
+
+14) [China refused to admit alarming unemployment](https://gainwithndekere.com/china-refused-to-admit-alarming-unemployment/index.htm)
+
+15) [The world’s first zero-waste flight. More than 160 people only discharge a small garbage bag!](https://gainwithndekere.com/the-worlds-first-zero-waste-flight-more-than-160-people-only-discharge-a-small-garbage-bag/index.htm)
+
+16) [Vietnam:The total solar eclipse will appear on July 2](https://gainwithndekere.com/vietnamthe-total-solar-eclipse-will-appear-on-july-2/index.htm)
+
