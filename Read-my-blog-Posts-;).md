@@ -61,3 +61,19 @@
 31) [Trump foresees a “very substantial” commercial agreement between the United States and the United Kingdom](https://gainwithndekere.com/trump-foresees-a-very-substantial-commercial-agreement-between-the-united-states-and-the-united-kingdom/index.htm)
 
 32) [Saudi Arabia and the UAE charge Qatar for disengagement from Mecca resolutions against Iran](https://gainwithndekere.com/saudi-arabia-and-the-uae-charge-qatar-for-disengagement-from-mecca-resolutions-against-iran/index.htm)
+
+33) [Emirates, Turkish Airlines and EgyptAir suspend flights to Sudan due to escalating violence](https://gainwithndekere.com/emirates-turkish-airlines-and-egyptair-suspend-flights-to-sudan-due-to-escalating-violence/index.htm)
+
+34) [1 year income of 8.8 billion$ , Wanda Sports domineering to the US IPO](https://gainwithndekere.com/1-year-income-of-8-8-billion-wanda-sports-domineering-to-the-us-ipo/index.htm)
+
+35) [NASA will open the International Space Station to the public next year, and 400 million yuan will go to a depreciation?](https://gainwithndekere.com/nasa-will-open-the-international-space-station-to-the-public-next-year-and-400-million-yuan-will-go-to-a-depreciation/index.htm)
+
+36) [Amazon & Google (the two major US Tech companies) are facing stricter antitrust review](https://gainwithndekere.com/amazon-google-the-two-major-us-tech-companies-are-facing-stricter-antitrust-review/index.htm)
+
+37) [Furious IEEE Peking University Professor: This is an insult to scientists all over the world!](https://gainwithndekere.com/furious-ieee-peking-university-professor-this-is-an-insult-to-scientists-all-over-the-world/index.htm)
+
+38) [Does the White House hope that the destroyer Kane “disappear” during the US presidential visit to Japan? Trump denied](https://gainwithndekere.com/does-the-white-house-hope-that-the-destroyer-kane-will-disappear-during-the-us-presidential-visit-to-japan-trump-denied/index.htm)
+
+39) [Will China restrict Apple’s mobile phone as a counter-attack? The Ministry of Commerce responded](https://gainwithndekere.com/will-china-restrict-apples-mobile-phone-as-a-counter-attack-the-ministry-of-commerce-responded/index.htm)
+
+40) [King CEO will leave, Google closes YouTube Gaming App](https://gainwithndekere.com/king-ceo-will-leave-google-closes-youtube-game-app/index.htm)
