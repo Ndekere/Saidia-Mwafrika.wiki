@@ -53,3 +53,11 @@
 27) [World news: The US halts tax imposition on Mexico; The Philippines needs a move to protect the marine environment in the South China Sea](https://gainwithndekere.com/world-news-the-us-halts-tax-imposition-on-mexico-the-philippines-needs-a-move-to-protect-the-marine-environment-in-the-south-china-sea/index.htm)
 
 28) [President Trump wrote a sentence about the Moon, people who understood the surface hurriedly laughed, not expecting what he said was bigger than that.](https://gainwithndekere.com/president-trump-wrote-a-sentence-about-the-moon-people-who-understood-the-surface-hurriedly-laughed-not-expecting-what-he-said-was-bigger-than-that/index.htm)
+
+29) [Republicans ask Trump for a slow exit from Syria until ISIS is defeated](https://gainwithndekere.com/republicans-ask-trump-for-a-slow-exit-from-syria-until-isis-is-defeated/index.htm)
+
+30) [A former CIA agent pleads guilty to passing secrets to China: names, numbers, secret installations …](https://gainwithndekere.com/a-former-cia-agent-pleads-guilty-to-passing-secrets-to-china-names-numbers-secret-installations/index.htm)
+
+31) [Trump foresees a “very substantial” commercial agreement between the United States and the United Kingdom](https://gainwithndekere.com/trump-foresees-a-very-substantial-commercial-agreement-between-the-united-states-and-the-united-kingdom/index.htm)
+
+32) [Saudi Arabia and the UAE charge Qatar for disengagement from Mecca resolutions against Iran](https://gainwithndekere.com/saudi-arabia-and-the-uae-charge-qatar-for-disengagement-from-mecca-resolutions-against-iran/index.htm)
